@@ -1,13 +1,25 @@
-// Zed settings
-//
-// For information on how to configure Zed, see the Zed
-// documentation: https://zed.dev/docs/configuring-zed
-//
-// To see all of Zed's default settings without changing your
-// custom settings, run `zed: open default settings` from the
-// command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "edit_predictions": {
+    "mode": "subtle",
+    "copilot": {
+      "proxy": null,
+      "proxy_no_verify": null
+    },
+    "enabled_in_text_threads": false
+  },
+  "show_edit_predictions": false,
+  "agent": {
+    "model_parameters": [],
+    "inline_assistant_model": {
+      "provider": "zed.dev",
+      "model": "claude-3-7-sonnet-latest"
+    },
+    "version": "2"
+  },
   "languages": {
+    "JavaScript": {
+      "show_edit_predictions": false
+    },
     "TOML": {
       "show_edit_predictions": true
     }
@@ -22,14 +34,15 @@
   "buffer_font_size": 13,
   "theme": {
     "mode": "system",
-    "light": "One Light",
-    "dark": "One Dark"
+    "light": "VSCode Dark Polished",
+    "dark": "Gruvbox Dark"
   },
   "autosave": "off",
   "restore_on_startup": "last_session",
   "hide_mouse": "on_typing_and_movement",
   "tab_bar": {
-    "show": false
+    "show": false,
+    "show_tab_bar_buttons": false
   },
   "inlay_hints": {
     "show": false
@@ -51,5 +64,12 @@
   },
   "scrollbar": {
     "show": "never"
+  },
+  "tab_size": 2,
+  "file_scan_exclusions": ["node_modules"],
+  "terminal": {
+    "font_weight": 100,
+    "font_size": 13,
+    "dock": "left"
   }
 }
