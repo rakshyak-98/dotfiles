@@ -25,16 +25,16 @@
     }
   },
   "features": {
-    "edit_prediction_provider": "zed"
+    "edit_prediction_provider": "supermaven"
   },
   "ensure_final_newline_on_save": true,
   "base_keymap": "VSCode",
   "vim_mode": true,
-  "ui_font_size": 13,
-  "buffer_font_size": 12.8,
+  "ui_font_size": 16,
+  "buffer_font_size": 13,
   "theme": {
     "mode": "system",
-    "light": "VSCode Dark Polished",
+    "light": "Rosé Pine Moon",
     "dark": "VSCode Dark Polished"
   },
   "autosave": "off",
@@ -72,5 +72,21 @@
     "font_size": 13,
     "dock": "left"
   },
-  "remove_trailing_whitespace_on_save": true
+  "remove_trailing_whitespace_on_save": true,
+  "show_whitespaces": null,
+  "gutter": {
+    "folds": false
+  },
+  "indent_guides": {
+    "enabled": false
+  },
+  "inline_code_actions": null,
+  "confirm_quit": true,
+  "cursor_shape": "hollow",
+  "toolbar": {
+    "quick_actions": false,
+    "agent_review": false,
+    "code_actions": false
+  },
+  "always_treat_brackets_as_autoclosed": true
 }
