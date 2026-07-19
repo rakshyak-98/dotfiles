@@ -10,7 +10,6 @@ set relativenumber
 set cursorline
 set showcmd
 set laststatus=2
-set wildmenu
 set lazyredraw
 
 set expandtab

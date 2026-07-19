@@ -1,1 +1,7 @@
-{}
+{
+    "workbench.colorTheme": "Dark Modern",
+    "chat.viewSessions.orientation": "stacked",
+    "chat.editor.fontWeight": "100",
+    "editor.fontWeight": "100",
+    "go.toolsManagement.autoUpdate": true
+}
