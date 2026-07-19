@@ -1,0 +1,13 @@
+[init]
+	defaultBranch = main
+[core]
+	excludesFile = /home/ubuntu/.config/git/.gitignore
+[credential "https://github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[user]
+	email = rakshak1998@gmail.com
+	name = rakshyak-98

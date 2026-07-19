@@ -1,0 +1,27 @@
+[font]
+size = 10
+
+[window]
+opacity = 0.95
+dimensions = { columns = 110, lines = 30 }
+
+# Use Thin for every style so bold/bright text never switches to a heavy face
+[font.normal]
+family = "JetBrains Mono NL"
+style = "Thin"
+
+[font.bold]
+family = "JetBrains Mono NL"
+style = "Thin"
+
+[font.italic]
+family = "JetBrains Mono NL"
+style = "Thin Italic"
+
+[font.bold_italic]
+family = "JetBrains Mono NL"
+style = "Thin Italic"
+
+[shell]
+program = "/usr/bin/tmux"
+args = ["new-session", "-A", "-s", "main"]

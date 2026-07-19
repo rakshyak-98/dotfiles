@@ -1,0 +1,116 @@
+{
+  "debugger": {
+    "save_breakpoints": false,
+  },
+  "buffer_font_family": "JetBrains Mono NL",
+  "preferred_line_length": 80,
+  "hard_tabs": false,
+  "buffer_font_size": 13,
+  "buffer_font_weight": 100.0,
+  "use_on_type_format": false,
+  "cli_default_open_behavior": "existing_window",
+  "vertical_scroll_margin": 1,
+  "outline_panel": {
+    "dock": "left",
+  },
+  "collaboration_panel": {
+    "dock": "left",
+  },
+  "git_panel": {
+    "dock": "left",
+  },
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Zed (Default)",
+    "dark": "Zed (Default)",
+  },
+  "agent_buffer_font_size": 12.0,
+  "ui_font_weight": 100.0,
+  "agent_ui_font_size": 12.0,
+  "soft_wrap": "bounded",
+  "session": {
+    "trust_all_worktrees": true,
+  },
+  "edit_predictions": {
+    "provider": "zed",
+    "mode": "subtle",
+    "copilot": {
+      "proxy": null,
+      "proxy_no_verify": null,
+    },
+  },
+  "show_edit_predictions": false,
+  "agent": {
+    "default_profile": "ask",
+    "default_model": {
+      "provider": "google",
+      "model": "gemini-2.5-flash-lite",
+      "enable_thinking": true,
+    },
+    "dock": "right",
+    "model_parameters": [],
+    "inline_assistant_model": {
+      "provider": "zed.dev",
+      "model": "claude-3-7-sonnet-latest",
+    },
+  },
+  "languages": {
+    "JavaScript": {
+      "show_edit_predictions": false,
+    },
+  },
+  "ensure_final_newline_on_save": false,
+  "base_keymap": "VSCode",
+  "vim_mode": true,
+  "ui_font_size": 13,
+  "ui_font_family": "JetBrains Mono NL",
+  "theme": {
+    "mode": "dark",
+    "dark": "Gruvbox Material Neovim Dark",
+    "light": "Anysphere Theme",
+  },
+  "autosave": "on_focus_change",
+  "restore_on_startup": "last_workspace",
+  "hide_mouse": "on_typing_and_action",
+  "tab_bar": {
+    "show": false,
+    "show_tab_bar_buttons": false,
+  },
+  "use_smartcase_search": true,
+  "format_on_save": "off",
+  "project_panel": {
+    "entry_spacing": "comfortable",
+    "hide_gitignore": false,
+    "default_width": 300.0,
+    "dock": "left",
+    "auto_reveal_entries": true,
+    "git_status": true,
+  },
+  "selection_highlight": false,
+  "vim": {
+    "toggle_relative_line_numbers": true,
+    "use_system_clipboard": "always",
+  },
+  "scrollbar": {
+    "show": "never",
+  },
+  "tab_size": 2,
+  "file_scan_exclusions": ["node_modules"],
+  "terminal": {
+    "font_family": "JetBrains Mono NL",
+    "font_size": 13.0,
+    "font_weight": 100.0,
+  },
+  "remove_trailing_whitespace_on_save": false,
+  "gutter": {
+    "folds": false,
+  },
+  "indent_guides": {
+    "background_coloring": "disabled",
+    "coloring": "fixed",
+    "active_line_width": 1,
+    "line_width": 1,
+    "enabled": true,
+  },
+  "cursor_shape": "underline",
+}
