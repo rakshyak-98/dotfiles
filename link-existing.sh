@@ -51,3 +51,4 @@ link_existing i3 .config/i3/config
 link_existing vim .vimrc
 link_existing bash .bashrc
 link_existing bash .profile
+link_existing ranger .config/ranger

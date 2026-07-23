@@ -217,6 +217,23 @@ alias v='nvim'
 
 alias mkcd='(){ mkdir -p "$1" && cd "$1"; }'
 
+# -----------------------------------------------------------------------------
+# ranger — terminal file explorer (cd into last dir on quit)
+# -----------------------------------------------------------------------------
+ranger_cd() {
+  local temp_file chosen_dir
+  temp_file="$(mktemp -t "ranger_cd.XXXXXXXXXX")" || return
+  ranger --choosedir="$temp_file" -- "${@:-$PWD}"
+  if chosen_dir="$(<"$temp_file")" && [[ -n $chosen_dir && $chosen_dir != $PWD ]]; then
+    cd -- "$chosen_dir"
+  fi
+  rm -f -- "$temp_file"
+}
+alias r='ranger_cd'
+alias ranger='ranger_cd'
+# Ctrl-O → open ranger (elite muscle memory)
+bindkey -s '^o' 'ranger_cd\n'
+
 if (( $+commands[wl-copy] )); then
   alias copy='wl-copy'
   alias paste='wl-paste'
