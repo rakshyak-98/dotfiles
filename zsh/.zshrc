@@ -65,19 +65,14 @@ autoload -Uz colors && colors
 _git_prompt_info() {
   # Fast path: not a git repo
   git rev-parse --is-inside-work-tree &>/dev/null || return
-  local branch dirty
+  local branch
   branch="$(git symbolic-ref --quiet --short HEAD 2>/dev/null \
     || git describe --tags --exact-match 2>/dev/null \
     || git rev-parse --short HEAD 2>/dev/null)" || return
-  # Dirty check (ignore untracked for speed, matching prior DISABLE_UNTRACKED_FILES_DIRTY)
-  if ! git diff --quiet --ignore-submodules --cached 2>/dev/null \
-     || ! git diff --quiet --ignore-submodules 2>/dev/null; then
-    dirty="%{$fg[yellow]%}✗"
-  fi
-  echo "%{$fg[blue]%}git:(%{$fg[red]%}${branch}%{$fg[blue]%}) ${dirty}%{$reset_color%}"
+  echo "%{$fg[blue]%}git:(%{$fg[red]%}${branch}%{$fg[blue]%})%{$reset_color%}"
 }
 
-PROMPT='%(?:%{$fg[green]%}➜ :%{$fg[red]%}➜ ) %{$fg[cyan]%}%c%{$reset_color%} $(_git_prompt_info)'
+PROMPT='%(?:%{$fg[green]%}➜ :%{$fg[red]%}➜ ) %{$fg[cyan]%}%c%{$reset_color%} $(_git_prompt_info) '
 
 # -----------------------------------------------------------------------------
 # zoxide + fzf (small; keep eager)
