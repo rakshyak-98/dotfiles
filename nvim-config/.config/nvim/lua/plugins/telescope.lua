@@ -77,8 +77,8 @@ return {
       },
     },
     keys = {
+      -- Do not bind "-" — that is netrw's (and Vim's) default "up directory"
       { "<leader>e", "<cmd>Oil<CR>", desc = "Open file explorer (oil)" },
-      { "-", "<cmd>Oil<CR>", desc = "Open parent directory (oil)" },
     },
   },
 }

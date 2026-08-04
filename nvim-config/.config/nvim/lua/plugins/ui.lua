@@ -21,22 +21,6 @@ return {
   },
 
   {
-    "folke/which-key.nvim",
-    event = "VeryLazy",
-    opts = {
-      preset = "modern",
-      spec = {
-        { "<leader>f", group = "find" },
-        { "<leader>g", group = "git" },
-        { "<leader>c", group = "code" },
-        { "<leader>s", group = "split/search" },
-        { "<leader>b", group = "buffer" },
-        { "<leader>u", group = "ui" },
-      },
-    },
-  },
-
-  {
     "lukas-reineke/indent-blankline.nvim",
     main = "ibl",
     opts = {

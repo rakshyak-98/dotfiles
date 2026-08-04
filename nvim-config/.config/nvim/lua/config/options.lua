@@ -50,7 +50,8 @@ opt.clipboard = "unnamedplus"
 opt.updatetime = 200
 opt.timeoutlen = 300
 opt.completeopt = "menu,menuone,noselect"
-opt.wildmode = "longest:full,full"
+opt.wildmenu = true
+opt.wildmode = "full"
 opt.list = true
 opt.listchars = { tab = "» ", trail = "·", nbsp = "␣" }
 opt.fillchars = { eob = " " }

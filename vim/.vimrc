@@ -38,23 +38,14 @@ set noswapfile
 set splitbelow
 set splitright
 set updatetime=200
+set wildmenu
+set wildmode=full
 
 let mapleader = " "
 
 nnoremap <leader>w :w<CR>
 nnoremap <leader>q :q<CR>
 nnoremap <esc> :noh<return><esc>
-
-nnoremap <C-h> <C-w>h
-nnoremap <C-j> <C-w>j
-nnoremap <C-k> <C-w>k
-nnoremap <C-l> <C-w>l
-
-nnoremap <S-h> :bprevious<CR>
-nnoremap <S-l> :bnext<CR>
-
-vnoremap < <gv
-vnoremap > >gv
 
 colorscheme habamax
 
