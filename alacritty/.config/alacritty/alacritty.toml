@@ -41,6 +41,7 @@ size = 10
 [window]
 opacity = 0.95
 dimensions = { columns = 110, lines = 30 }
+padding = { x = 2, y = 2 }
 
 # Use Thin for every style so bold/bright text never switches to a heavy face
 [font.normal]
