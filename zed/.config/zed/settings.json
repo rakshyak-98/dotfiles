@@ -5,12 +5,18 @@
   "buffer_font_family": "JetBrains Mono NL",
   "preferred_line_length": 80,
   "hard_tabs": false,
-  "buffer_font_size": 13,
+  "buffer_font_size": 12,
   "buffer_font_weight": 100.0,
   "use_on_type_format": false,
   "cli_default_open_behavior": "existing_window",
   "vertical_scroll_margin": 1,
   "outline_panel": {
+    "folder_icons": false,
+    "file_icons": false,
+    "indent_guides": {
+      "show": "never"
+    },
+    "indent_size": 0.0,
     "dock": "left",
   },
   "collaboration_panel": {
@@ -65,9 +71,9 @@
   "ui_font_size": 14,
   "ui_font_family": "JetBrains Mono NL",
   "theme": {
-    "mode": "dark",
+    "mode": "light",
     "dark": "Gruvbox Material Neovim Dark",
-    "light": "Anysphere Theme",
+    "light": "VSCode Light+",
   },
   "autosave": "on_focus_change",
   "restore_on_startup": "last_workspace",
@@ -79,6 +85,12 @@
   "use_smartcase_search": true,
   "format_on_save": "off",
   "project_panel": {
+    "folder_icons": false,
+    "file_icons": false,
+    "indent_guides": {
+      "show": "never"
+    },
+    "indent_size": 0.0,
     "entry_spacing": "comfortable",
     "hide_gitignore": false,
     "default_width": 300.0,

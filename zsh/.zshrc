@@ -23,6 +23,13 @@ export GOROOT="${GOROOT:-/usr/local/go}"
 export GOPATH="${GOPATH:-$HOME/go}"
 path+=("$GOROOT/bin" "$GOPATH/bin")
 
+# Flutter + Android SDK + Chrome (web)
+export FLUTTER_ROOT="${FLUTTER_ROOT:-$HOME/flutter}"
+export ANDROID_HOME="${ANDROID_HOME:-$HOME/Android/Sdk}"
+export ANDROID_SDK_ROOT="${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
+export CHROME_EXECUTABLE="${CHROME_EXECUTABLE:-/usr/bin/google-chrome}"
+path=("$FLUTTER_ROOT/bin" "$ANDROID_HOME/cmdline-tools/latest/bin" "$ANDROID_HOME/platform-tools" $path)
+
 # -----------------------------------------------------------------------------
 # Core options
 # -----------------------------------------------------------------------------

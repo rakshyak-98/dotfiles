@@ -1,19 +1,17 @@
 return {
   {
-    "folke/tokyonight.nvim",
+    "Mofiqul/vscode.nvim",
     lazy = false,
     priority = 1000,
     opts = {
-      style = "night",
+      style = "light",
       transparent = false,
-      styles = {
-        comments = { italic = true },
-        keywords = { italic = false },
-      },
+      italic_comments = true,
     },
     config = function(_, opts)
-      require("tokyonight").setup(opts)
-      vim.cmd.colorscheme("tokyonight-night")
+      vim.o.background = "light"
+      require("vscode").setup(opts)
+      vim.cmd.colorscheme("vscode")
     end,
   },
 }
