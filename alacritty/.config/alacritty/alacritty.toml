@@ -61,4 +61,4 @@ style = "Thin Italic"
 
 [shell]
 program = "/usr/bin/tmux"
-args = ["new-session", "-A", "-s", "main"]
+args = ["new-session"]
