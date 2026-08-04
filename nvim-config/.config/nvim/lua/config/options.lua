@@ -5,10 +5,6 @@ local g = vim.g
 g.mapleader = " "
 g.maplocalleader = "\\"
 
--- Disable netrw in favor of oil.nvim
-g.loaded_netrw = 1
-g.loaded_netrwPlugin = 1
-
 opt.encoding = "utf-8"
 opt.fileencoding = "utf-8"
 
