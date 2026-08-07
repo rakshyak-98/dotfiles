@@ -72,7 +72,7 @@
   "ui_font_family": "JetBrains Mono NL",
   "theme": {
     "mode": "light",
-    "dark": "Gruvbox Material Neovim Dark",
+    "dark": "Ayu Mirage",
     "light": "VSCode Light+",
   },
   "autosave": "on_focus_change",
