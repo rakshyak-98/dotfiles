@@ -39,6 +39,8 @@ link_existing() {
 link_existing zsh .zshrc
 link_existing zsh .zshenv
 link_existing alacritty .config/alacritty/alacritty.toml
+link_existing alacritty .config/alacritty/themes/dark.toml
+link_existing alacritty .config/alacritty/themes/light.toml
 link_existing tmux .config/tmux/tmux.conf
 link_existing zed .config/zed/settings.json
 link_existing zed .config/zed/keymap.json
