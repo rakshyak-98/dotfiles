@@ -42,6 +42,8 @@ link_existing alacritty .config/alacritty/alacritty.toml
 link_existing alacritty .config/alacritty/themes/dark.toml
 link_existing alacritty .config/alacritty/themes/light.toml
 link_existing tmux .config/tmux/tmux.conf
+link_existing tmux .config/tmux/themes/dark.conf
+link_existing tmux .config/tmux/themes/light.conf
 link_existing zed .config/zed/settings.json
 link_existing zed .config/zed/keymap.json
 link_existing git .gitconfig

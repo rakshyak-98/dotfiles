@@ -72,7 +72,7 @@
   "ui_font_family": "JetBrains Mono NL",
   "theme": {
     "mode": "light",
-    "dark": "Ayu Mirage",
+    "dark": "Visual Studio Dark (VS Code)",
     "light": "VSCode Light+",
   },
   "autosave": "on_focus_change",
