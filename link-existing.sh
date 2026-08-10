@@ -41,11 +41,14 @@ link_existing zsh .zshenv
 link_existing alacritty .config/alacritty/alacritty.toml
 link_existing alacritty .config/alacritty/themes/dark.toml
 link_existing alacritty .config/alacritty/themes/light.toml
+link_existing alacritty .config/alacritty/themes/habamax.toml
 link_existing tmux .config/tmux/tmux.conf
 link_existing tmux .config/tmux/themes/dark.conf
 link_existing tmux .config/tmux/themes/light.conf
+link_existing tmux .config/tmux/themes/habamax.conf
 link_existing zed .config/zed/settings.json
 link_existing zed .config/zed/keymap.json
+link_existing zed .config/zed/themes/habamax.json
 link_existing git .gitconfig
 link_existing git .config/git/.gitignore
 link_existing nvim-config .config/nvim
@@ -53,6 +56,7 @@ link_existing gh .config/gh/config.yml
 link_existing gh .config/gh/hosts.yml
 link_existing i3 .config/i3/config
 link_existing vim .vimrc
+link_existing vim .vim/themes/habamax.vim
 link_existing bash .bashrc
 link_existing bash .profile
 link_existing ranger .config/ranger

@@ -1,5 +1,5 @@
-# Switch theme: change the import below to themes/light.toml or themes/dark.toml
-import = ["~/.config/alacritty/themes/dark.toml"]
+# Switch theme: change the import below to themes/habamax.toml, themes/light.toml, or themes/dark.toml
+import = ["~/.config/alacritty/themes/habamax.toml"]
 
 [font]
 size = 9

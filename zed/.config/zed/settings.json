@@ -71,9 +71,9 @@
   "ui_font_size": 15,
   "ui_font_family": "JetBrains Mono NL",
   "theme": {
-    "mode": "light",
-    "dark": "Visual Studio Dark (VS Code)",
-    "light": "VSCode Light+",
+    "mode": "dark",
+    "dark": "Habamax",
+    "light": "Habamax",
   },
   "autosave": "on_focus_change",
   "restore_on_startup": "last_workspace",

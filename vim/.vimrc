@@ -47,7 +47,8 @@ nnoremap <leader>w :w<CR>
 nnoremap <leader>q :q<CR>
 nnoremap <esc> :noh<return><esc>
 
-colorscheme habamax
+" Switch theme: change the source below to themes/habamax.vim (or another theme)
+source ~/.vim/themes/habamax.vim
 
 augroup vimrc_basics
   autocmd!

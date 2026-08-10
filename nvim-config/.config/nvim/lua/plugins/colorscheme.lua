@@ -1,17 +1,13 @@
+-- Switch theme: change the require below to themes.habamax (or another theme module)
 return {
   {
-    "Mofiqul/vscode.nvim",
+    -- Built-in colorscheme loader (no external plugin)
+    dir = vim.fn.stdpath("config"),
+    name = "colorscheme",
     lazy = false,
     priority = 1000,
-    opts = {
-      style = "light",
-      transparent = false,
-      italic_comments = true,
-    },
-    config = function(_, opts)
-      vim.o.background = "light"
-      require("vscode").setup(opts)
-      vim.cmd.colorscheme("vscode")
+    config = function()
+      require("themes.habamax")
     end,
   },
 }

@@ -1,0 +1,36 @@
+# -----------------------------------------------------------------------------
+# Habamax (official Vim/Neovim terminal ANSI palette)
+# https://github.com/vim/colorschemes — colors/habamax.vim
+# -----------------------------------------------------------------------------
+
+[colors.primary]
+background = "#1c1c1c"
+foreground = "#bcbcbc"
+
+[colors.cursor]
+text = "#1c1c1c"
+cursor = "#bcbcbc"
+
+[colors.selection]
+text = "#1c1c1c"
+background = "#87afaf"
+
+[colors.normal]
+black = "#1c1c1c"
+red = "#d75f5f"
+green = "#87af87"
+yellow = "#afaf87"
+blue = "#5f87af"
+magenta = "#af87af"
+cyan = "#5f8787"
+white = "#9e9e9e"
+
+[colors.bright]
+black = "#767676"
+red = "#d7875f"
+green = "#afd7af"
+yellow = "#d7d787"
+blue = "#87afd7"
+magenta = "#d7afd7"
+cyan = "#87afaf"
+white = "#bcbcbc"

@@ -31,7 +31,7 @@ require("lazy").setup({
     version = false,
   },
   install = {
-    colorscheme = { "vscode", "habamax" },
+    colorscheme = { "habamax" },
   },
   checker = {
     enabled = true,
