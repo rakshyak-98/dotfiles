@@ -1,0 +1,97 @@
+/* Habamax — matches dotfiles palette (vim, zed, alacritty, tmux) */
+
+.theme-dark {
+  --background-primary: #1c1c1c;
+  --background-primary-alt: #262626;
+  --background-secondary: #262626;
+  --background-secondary-alt: #303030;
+  --background-modifier-border: #585858;
+  --background-modifier-form-field: #262626;
+  --background-modifier-hover: #303030;
+  --background-modifier-active-hover: #3a3a3a;
+  --background-modifier-success: #87af87;
+  --background-modifier-error: #d75f5f;
+  --background-modifier-border-focus: #5f87af;
+
+  --text-normal: #bcbcbc;
+  --text-muted: #9e9e9e;
+  --text-faint: #767676;
+  --text-accent: #5f87af;
+  --text-accent-hover: #87afd7;
+  --text-error: #d75f5f;
+  --text-success: #87af87;
+  --text-warning: #d7875f;
+
+  --interactive-accent: #5f87af;
+  --interactive-accent-hover: #87afd7;
+
+  --color-red: #d75f5f;
+  --color-orange: #d7875f;
+  --color-yellow: #afaf87;
+  --color-green: #87af87;
+  --color-cyan: #5f8787;
+  --color-blue: #5f87af;
+  --color-purple: #af87af;
+  --color-pink: #d7afd7;
+
+  --text-highlight-bg: #87af8733;
+  --text-selection: #87afaf3d;
+
+  --link-color: #87afd7;
+  --link-color-hover: #87afaf;
+  --link-external-color: #87af87;
+
+  --code-normal: #87af87;
+  --code-background: #262626;
+
+  --graph-line: #585858;
+  --graph-node: #5f87af;
+  --graph-node-unresolved: #767676;
+
+  --tag-color: #afaf87;
+  --tag-background: #303030;
+
+  --titlebar-background: #1c1c1c;
+  --titlebar-background-focused: #1c1c1c;
+
+  --nav-indentation-guide-color: #585858;
+  --indentation-guide-color: #585858;
+
+  --table-border-color: #585858;
+  --table-header-background: #262626;
+  --table-row-alt-background: #26262680;
+
+  --checkbox-color: #5f87af;
+  --checkbox-color-hover: #87afd7;
+
+  --hr-color: #585858;
+
+  --font-text-weight: 300;
+  --font-interface-weight: 300;
+}
+
+.markdown-source-view.mod-cm6 .cm-lineNumbers .cm-gutterElement {
+  color: #585858;
+}
+
+.markdown-source-view.mod-cm6 .cm-activeLineGutter {
+  color: #ffaf5f;
+}
+
+.markdown-source-view.mod-cm6 .cm-activeLine {
+  background-color: #303030bf;
+}
+
+.markdown-source-view.mod-cm6 .cm-cursor {
+  border-bottom: 2px solid #ffaf5f !important;
+  border-left: none !important;
+}
+
+body {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}

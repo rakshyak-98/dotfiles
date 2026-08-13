@@ -60,3 +60,4 @@ link_existing vim .vim/themes/habamax.vim
 link_existing bash .bashrc
 link_existing bash .profile
 link_existing ranger .config/ranger
+link_existing obsidian .config/obsidian/obsidian.json

@@ -1,0 +1,14 @@
+{
+  "vimMode": true,
+  "tabSize": 2,
+  "useTab": false,
+  "showLineNumber": true,
+  "readableLineLength": true,
+  "showInlineTitle": false,
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "current",
+  "promptDelete": false,
+  "trashOption": "local",
+  "attachmentFolderPath": "attachments",
+  "propertiesInDocument": "visible"
+}

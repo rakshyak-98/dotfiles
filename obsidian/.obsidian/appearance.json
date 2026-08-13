@@ -1,0 +1,16 @@
+{
+  "theme": "obsidian",
+  "cssTheme": "",
+  "accentColor": "#5f87af",
+  "baseFontSize": 16,
+  "enabledCssSnippets": [
+    "habamax"
+  ],
+  "interfaceFontFamily": "JetBrains Mono NL",
+  "textFontFamily": "JetBrains Mono NL",
+  "monospaceFontFamily": "JetBrains Mono NL",
+  "translucency": false,
+  "nativeMenus": false,
+  "showRibbon": false,
+  "showViewHeader": false
+}
