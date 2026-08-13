@@ -1,11 +1,9 @@
 {
   "theme": "obsidian",
-  "cssTheme": "",
+  "cssTheme": "Habamax",
   "accentColor": "#5f87af",
   "baseFontSize": 16,
-  "enabledCssSnippets": [
-    "habamax"
-  ],
+  "enabledCssSnippets": [],
   "interfaceFontFamily": "JetBrains Mono NL",
   "textFontFamily": "JetBrains Mono NL",
   "monospaceFontFamily": "JetBrains Mono NL",
