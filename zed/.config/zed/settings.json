@@ -1,49 +1,60 @@
 {
+  "show_wrap_guides": true,
+  "active_pane_modifiers": {
+    "inactive_opacity": 1.0,
+  },
+  "file_finder": {
+    "file_icons": true,
+  },
+  "git": {
+    "inline_blame": {
+      "padding": 7,
+      "location": "status_bar",
+    },
+  },
   "debugger": {
-    "save_breakpoints": false
+    "save_breakpoints": false,
   },
   "buffer_font_family": "JetBrains Mono NL",
-  "preferred_line_length": 80,
   "hard_tabs": false,
-  "buffer_font_size": 13,
+  "buffer_font_size": 12,
   "buffer_font_weight": 100.0,
-  "use_on_type_format": false,
+  "use_on_type_format": true,
   "cli_default_open_behavior": "existing_window",
   "vertical_scroll_margin": 1,
   "outline_panel": {
     "folder_icons": false,
     "file_icons": false,
     "indent_guides": {
-      "show": "never"
+      "show": "never",
     },
     "indent_size": 0.0,
-    "dock": "left"
+    "dock": "left",
   },
   "collaboration_panel": {
-    "dock": "left"
+    "dock": "left",
   },
   "git_panel": {
-    "dock": "left"
+    "dock": "left",
   },
   "icon_theme": {
     "mode": "dark",
     "light": "Zed (Default)",
-    "dark": "Zed (Default)"
+    "dark": "Zed (Default)",
   },
   "agent_buffer_font_size": 12.0,
   "ui_font_weight": 100.0,
   "agent_ui_font_size": 12.0,
-  "soft_wrap": "bounded",
   "session": {
-    "trust_all_worktrees": true
+    "trust_all_worktrees": true,
   },
   "edit_predictions": {
     "provider": "zed",
     "mode": "subtle",
     "copilot": {
       "proxy": null,
-      "proxy_no_verify": null
-    }
+      "proxy_no_verify": null,
+    },
   },
   "show_edit_predictions": false,
   "agent": {
@@ -51,19 +62,19 @@
     "default_model": {
       "provider": "google",
       "model": "gemini-2.5-flash-lite",
-      "enable_thinking": true
+      "enable_thinking": true,
     },
     "dock": "right",
     "model_parameters": [],
     "inline_assistant_model": {
       "provider": "zed.dev",
-      "model": "claude-3-7-sonnet-latest"
-    }
+      "model": "claude-3-7-sonnet-latest",
+    },
   },
   "languages": {
     "JavaScript": {
-      "show_edit_predictions": false
-    }
+      "show_edit_predictions": false,
+    },
   },
   "ensure_final_newline_on_save": false,
   "base_keymap": "VSCode",
@@ -73,26 +84,26 @@
   "theme": {
     "mode": "dark",
     "dark": "Habamax",
-    "light": "Habamax Light"
+    "light": "Habamax Light",
   },
   "autosave": {
     "after_delay": {
-      "milliseconds": 300 
-    }
+      "milliseconds": 300,
+    },
   },
   "restore_on_startup": "last_workspace",
   "hide_mouse": "on_typing_and_action",
   "tab_bar": {
     "show": false,
-    "show_tab_bar_buttons": false
+    "show_tab_bar_buttons": false,
   },
   "use_smartcase_search": true,
-  "format_on_save": "off",
+  "format_on_save": "on",
   "project_panel": {
     "folder_icons": false,
     "file_icons": false,
     "indent_guides": {
-      "show": "never"
+      "show": "never",
     },
     "indent_size": 0.0,
     "entry_spacing": "comfortable",
@@ -100,31 +111,34 @@
     "default_width": 300.0,
     "dock": "left",
     "auto_reveal_entries": false,
-    "git_status": true
+    "git_status": true,
   },
   "selection_highlight": false,
   "vim": {
+    "cursor_shape": {
+      "insert": "inherit",
+    },
+    "use_smartcase_find": true,
     "toggle_relative_line_numbers": true,
-    "use_system_clipboard": "always"
+    "use_system_clipboard": "always",
   },
   "scrollbar": {
-    "show": "never"
+    "show": "never",
   },
   "tab_size": 2,
-  "file_scan_exclusions": [
-    "node_modules"
-  ],
+  "file_scan_exclusions": ["node_modules"],
   "terminal": {
     "font_family": "JetBrains Mono NL",
     "font_size": 13.0,
-    "font_weight": 100.0
+    "font_weight": 100.0,
   },
   "remove_trailing_whitespace_on_save": false,
   "gutter": {
-    "folds": false
+    "folds": false,
   },
   "indent_guides": {
-    "enabled": false
+    "enabled": false,
   },
-  "cursor_shape": "bar"
+  "cursor_shape": "underline",
+  "inline_code_actions": false,
 }
