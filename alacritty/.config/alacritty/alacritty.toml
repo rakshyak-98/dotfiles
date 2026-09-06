@@ -5,7 +5,7 @@ import = ["~/.config/alacritty/themes/habamax.toml"]
 size = 10
 
 [window]
-opacity = 0.85
+opacity = 0.90
 dimensions = { columns = 120, lines = 30 }
 padding = { x = 5, y = 5 }
 

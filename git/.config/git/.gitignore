@@ -1,6 +1,7 @@
 .vscode
 *.local
 .cursor/
+.claude/
 
 **/node_modules
 

@@ -1,4 +1,8 @@
 {
+  "prettier": {
+    "allowed": false
+  },
+  "formatter": "language_server",
   "show_wrap_guides": true,
   "active_pane_modifiers": {
     "inactive_opacity": 1.0,
@@ -38,7 +42,7 @@
     "dock": "left",
   },
   "icon_theme": {
-    "mode": "dark",
+    "mode": "light",
     "light": "Zed (Default)",
     "dark": "Zed (Default)",
   },
@@ -74,9 +78,56 @@
   "languages": {
     "JavaScript": {
       "show_edit_predictions": false,
+      "tab_size": 4,
+    },
+    "TypeScript": {
+      "tab_size": 4,
+    },
+    "TSX": {
+      "tab_size": 4,
+    },
+    "JSX": {
+      "tab_size": 4,
+    },
+    "JSON": {
+      "tab_size": 4,
+    },
+    "JSONC": {
+      "tab_size": 4,
+    },
+    "CSS": {
+      "tab_size": 4,
+    },
+    "SCSS": {
+      "tab_size": 4,
+    },
+    "HTML": {
+      "tab_size": 4,
+    },
+    "YAML": {
+      "tab_size": 4,
+    },
+    "Markdown": {
+      "tab_size": 4,
+    },
+    "GraphQL": {
+      "tab_size": 4,
+    },
+    "Vue.js": {
+      "tab_size": 4,
+    },
+    "Svelte": {
+      "tab_size": 4,
+    },
+    "Ruby": {
+      "tab_size": 4,
+    },
+    "Go": {
+      "hard_tabs": true,
+      "tab_size": 4,
     },
   },
-  "ensure_final_newline_on_save": false,
+  "ensure_final_newline_on_save": true,
   "base_keymap": "VSCode",
   "vim_mode": true,
   "ui_font_size": 15,
@@ -84,7 +135,7 @@
   "theme": {
     "mode": "dark",
     "dark": "Habamax",
-    "light": "Habamax Light",
+    "light": "VSCode Light Modern",
   },
   "autosave": {
     "after_delay": {
@@ -125,14 +176,14 @@
   "scrollbar": {
     "show": "never",
   },
-  "tab_size": 2,
+  "tab_size": 4,
   "file_scan_exclusions": ["node_modules"],
   "terminal": {
     "font_family": "JetBrains Mono NL",
     "font_size": 13.0,
     "font_weight": 100.0,
   },
-  "remove_trailing_whitespace_on_save": false,
+  "remove_trailing_whitespace_on_save": true,
   "gutter": {
     "folds": false,
   },
