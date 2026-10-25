@@ -47,8 +47,9 @@ nnoremap <leader>w :w<CR>
 nnoremap <leader>q :q<CR>
 nnoremap <esc> :noh<return><esc>
 
-" Switch theme: change the source below to themes/habamax.vim (or another theme)
-source ~/.vim/themes/habamax.vim
+" Theme: VS Code Light Modern. Switch by sourcing another file in ~/.vim/themes
+" (e.g. themes/habamax.vim for the dark built-in).
+source ~/.vim/themes/light.vim
 
 augroup vimrc_basics
   autocmd!

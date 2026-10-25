@@ -1,4 +1,5 @@
--- Switch theme: change the require below to themes.habamax (or another theme module)
+-- Theme: dark habamax. Switch by requiring another module in lua/themes
+-- (e.g. themes.light for VS Code Light Modern).
 return {
   {
     -- Built-in colorscheme loader (no external plugin)

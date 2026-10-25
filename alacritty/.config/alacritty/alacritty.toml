@@ -1,5 +1,5 @@
 # Switch theme: change the import below to themes/habamax.toml, themes/light.toml, or themes/dark.toml
-import = ["~/.config/alacritty/themes/habamax.toml"]
+import = ["~/.config/alacritty/themes/dark.toml"]
 
 [font]
 size = 10
@@ -26,6 +26,7 @@ style = "Thin Italic"
 family = "JetBrains Mono NL"
 style = "Thin Italic"
 
-[shell]
+# [shell] is deprecated since 0.14 (logs a warning on every launch); use [terminal.shell]
+[terminal.shell]
 program = "/usr/bin/tmux"
 args = ["new-session"]

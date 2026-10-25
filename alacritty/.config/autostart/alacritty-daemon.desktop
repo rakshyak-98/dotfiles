@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Alacritty Daemon
+Comment=Keep Alacritty preloaded so new windows open instantly
+Exec=alacritty --daemon
+NoDisplay=true
+X-GNOME-Autostart-enabled=true

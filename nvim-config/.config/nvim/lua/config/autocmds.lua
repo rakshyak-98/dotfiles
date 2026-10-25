@@ -88,3 +88,28 @@ autocmd("VimResized", {
     vim.cmd("tabdo wincmd =")
   end,
 })
+
+-- Single bottom line: hide the tmux status bar while nvim has the pane, so
+-- lualine is the only status line. tmux hooks restore it elsewhere.
+if vim.env.TMUX then
+  local function tmux_status(state)
+    vim.fn.jobstart({ "tmux", "set", "-g", "status", state }, { detach = true })
+  end
+
+  local group = augroup("tmux_status_bar", { clear = true })
+
+  autocmd({ "VimEnter", "VimResume" }, {
+    group = group,
+    callback = function()
+      tmux_status("off")
+    end,
+  })
+
+  autocmd({ "VimLeave", "VimSuspend" }, {
+    group = group,
+    callback = function()
+      -- synchronous: the event loop is gone by the time VimLeave returns
+      vim.fn.system({ "tmux", "set", "-g", "status", "on" })
+    end,
+  })
+end

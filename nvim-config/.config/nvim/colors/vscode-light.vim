@@ -1,0 +1,1 @@
+../../../../vim/.vim/colors/vscode-light.vim
