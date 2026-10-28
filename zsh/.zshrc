@@ -167,7 +167,6 @@ export PAGER='less'
 export LESS='-R'
 export LANG="${LANG:-en_US.UTF-8}"
 export LC_ALL="${LC_ALL:-en_US.UTF-8}"
-(( $+commands[cursor] )) && export GIT_EDITOR="${GIT_EDITOR:-nvim}"
 
 # -----------------------------------------------------------------------------
 # Aliases
@@ -183,10 +182,6 @@ fi
 if (( $+commands[bat] )); then
   alias cat='bat --paging=never'
   alias batp='bat'
-elif (( $+commands[batcat] )); then
-  alias bat='batcat'
-  alias cat='batcat --paging=never'
-  alias batp='batcat'
 fi
 
 (( $+commands[rg] )) && alias rgi='rg -i' && alias rgl='rg -l'
@@ -283,23 +278,11 @@ groot() {
 alias cdg='groot'
 
 fe() {
-  local file preview
-  if (( $+commands[bat] )); then
-    preview='bat --color=always --style=numbers --line-range=:200 {}'
-  elif (( $+commands[batcat] )); then
-    preview='batcat --color=always --style=numbers --line-range=:200 {}'
-  else
-    preview='head -200 {}'
-  fi
-  file="$(fzf --preview "$preview")" || return
+  local file
+  file="$(fzf --preview 'bat --color=always --style=numbers --line-range=:200 {} 2>/dev/null || head -200 {}')" || return
   ${EDITOR:-nvim} "$file"
 }
 
-fcd() {
-  local dir
-  dir="$(fd --type d --hidden --follow --exclude .git 2>/dev/null | fzf)" || return
-  cd "$dir"
-}
 
 # Fuzzy-switch git branch (local + remote), with log preview
 fbr() {
