@@ -91,10 +91,25 @@ if (( $+commands[fd] )); then
   export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
   export FZF_ALT_C_COMMAND='fd --type d --hidden --follow --exclude .git'
 fi
-export FZF_DEFAULT_OPTS='--height 40% --layout=reverse --border --info=inline'
+export FZF_DEFAULT_OPTS='--height 40% --layout=reverse --border --info=inline --bind=ctrl-/:toggle-preview'
+# Ctrl-T: preview files  |  Alt-C: preview dir tree  |  Ctrl-R: show full command on '?'
+export FZF_CTRL_T_OPTS="--preview 'bat --color=always --style=numbers --line-range=:200 {} 2>/dev/null || ls -la {}'"
+export FZF_ALT_C_OPTS="--preview 'eza --tree --level=2 --color=always {} 2>/dev/null | head -100'"
+export FZF_CTRL_R_OPTS="--preview 'echo {}' --preview-window down:3:hidden:wrap --bind '?:toggle-preview'"
 
-[[ -f /usr/share/doc/fzf/examples/key-bindings.zsh ]] && source /usr/share/doc/fzf/examples/key-bindings.zsh
-[[ -f /usr/share/doc/fzf/examples/completion.zsh ]] && source /usr/share/doc/fzf/examples/completion.zsh
+# Ctrl-T files, Ctrl-R history, Alt-C cd, `**<Tab>` completion
+if (( $+commands[fzf] )); then
+  source <(fzf --zsh 2>/dev/null) 2>/dev/null || {
+    [[ -f /usr/share/doc/fzf/examples/key-bindings.zsh ]] && source /usr/share/doc/fzf/examples/key-bindings.zsh
+    [[ -f /usr/share/doc/fzf/examples/completion.zsh ]] && source /usr/share/doc/fzf/examples/completion.zsh
+  }
+fi
+
+# direnv: per-project env vars from .envrc (run `direnv allow` once per project)
+(( $+commands[direnv] )) && eval "$(direnv hook zsh)"
+
+# bat as man pager (colored man pages)
+(( $+commands[bat] )) && export MANPAGER="sh -c 'col -bx | bat -l man -p'" MANROFFOPT='-c'
 
 # -----------------------------------------------------------------------------
 # Lazy nvm
@@ -202,6 +217,16 @@ alias gds='git diff --staged'
 alias gl='git log --oneline --graph --decorate -20'
 alias gst='git stash'
 alias gstp='git stash pop'
+alias gsw='git switch'
+alias gsw-='git switch -'
+alias grs='git restore'
+alias gfu='git commit --fixup'
+alias gri='git rebase -i --autosquash'
+alias gwip='git add -A && git commit -m "wip" --no-verify'
+alias gundo='git reset --soft HEAD~1'
+(( $+commands[lazygit] )) && alias lg='lazygit'
+(( $+commands[btop] )) && alias top='btop'
+alias ts='tmux-sessionizer'
 
 alias dps='docker ps --format "table {{.Names}}\t{{.Status}}\t{{.Ports}}"'
 alias dlogs='docker logs -f --tail=100'
@@ -275,6 +300,45 @@ fcd() {
   dir="$(fd --type d --hidden --follow --exclude .git 2>/dev/null | fzf)" || return
   cd "$dir"
 }
+
+# Fuzzy-switch git branch (local + remote), with log preview
+fbr() {
+  local branch
+  branch="$(git branch --all --sort=-committerdate --format='%(refname:short)' 2>/dev/null \
+    | grep -v HEAD \
+    | fzf --preview 'git log --oneline --graph --color=always -20 {}')" || return
+  git switch "${branch#origin/}"
+}
+
+# Fuzzy git log → show commit with delta
+flog() {
+  git log --oneline --color=always --decorate "$@" \
+    | fzf --ansi --no-sort --preview 'git show --color=always {1}' \
+          --preview-window right:60% \
+          --bind 'enter:execute(git show {1} | less -R)'
+}
+
+# Live ripgrep → fzf → open in $EDITOR at the matching line
+frg() {
+  local sel
+  sel="$(rg --color=always --line-number --no-heading --smart-case "${*:-}" 2>/dev/null \
+    | fzf --ansi --disabled --query "${*:-}" \
+          --bind "change:reload:rg --color=always --line-number --no-heading --smart-case {q} || true" \
+          --delimiter : \
+          --preview 'bat --color=always --highlight-line {2} {1}' \
+          --preview-window 'right:60%:+{2}-/2')" || return
+  ${EDITOR:-nvim} "+${${sel#*:}%%:*}" "${sel%%:*}"
+}
+
+# Fuzzy kill process
+fkill() {
+  local pids
+  pids="$(ps -eo pid,user,%cpu,%mem,cmd --sort=-%cpu | sed 1d | fzf -m | awk '{print $1}')" || return
+  [[ -n $pids ]] && echo "$pids" | xargs kill -"${1:-15}"
+}
+
+# What's listening on a port:  port 3000
+port() { ss -tulpn | grep -E ":${1}\b" }
 
 # Lightweight extract (common formats)
 extract() {

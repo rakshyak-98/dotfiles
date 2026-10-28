@@ -2,6 +2,7 @@
 	defaultBranch = main
 [core]
 	excludesFile = /home/ubuntu/.config/git/.gitignore
+	pager = delta
 [credential "https://github.com"]
 	helper = 
 	helper = !/usr/bin/gh auth git-credential
@@ -11,3 +12,46 @@
 [user]
 	email = rakshak1998@gmail.com
 	name = rakshyak-98
+[interactive]
+	diffFilter = delta --color-only
+[delta]
+	navigate = true        # n / N to jump between files in a diff
+	line-numbers = true
+	side-by-side = false   # toggle per-command: git -c delta.side-by-side=true diff
+[merge]
+	conflictStyle = zdiff3
+[diff]
+	algorithm = histogram
+	colorMoved = default
+[pull]
+	rebase = true
+[rebase]
+	autoStash = true
+	autoSquash = true
+	updateRefs = true
+[push]
+	autoSetupRemote = true
+	default = current
+[fetch]
+	prune = true
+[rerere]
+	enabled = true
+[branch]
+	sort = -committerdate
+[column]
+	ui = auto
+[help]
+	autocorrect = prompt
+[commit]
+	verbose = true
+[alias]
+	st = status -sb
+	co = checkout
+	sw = switch
+	br = branch
+	last = log -1 HEAD --stat
+	lg = log --graph --pretty=format:'%C(yellow)%h%Creset %C(auto)%d%Creset %s %C(dim)(%cr) %C(blue)<%an>%Creset' --abbrev-commit
+	recent = branch --sort=-committerdate --format='%(committerdate:relative)%09%(refname:short)'
+	unstage = restore --staged
+	amend = commit --amend --no-edit
+	cleanup = !git branch --merged | grep -vE '^\\*|main|master|stable' | xargs -r git branch -d
