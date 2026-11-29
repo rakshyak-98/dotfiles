@@ -1,0 +1,36 @@
+# -----------------------------------------------------------------------------
+# VS Code Light+ (official terminal ANSI palette)
+# https://github.com/microsoft/vscode/.../terminalColorRegistry.ts
+# -----------------------------------------------------------------------------
+
+[colors.primary]
+background = "#ffffff"
+foreground = "#333333"
+
+[colors.cursor]
+text = "#ffffff"
+cursor = "#333333"
+
+[colors.selection]
+text = "#333333"
+background = "#add6ff"
+
+[colors.normal]
+black = "#000000"
+red = "#cd3131"
+green = "#107c10"
+yellow = "#949800"
+blue = "#0451a5"
+magenta = "#bc05bc"
+cyan = "#0598bc"
+white = "#555555"
+
+[colors.bright]
+black = "#666666"
+red = "#cd3131"
+green = "#14ce14"
+yellow = "#b5ba00"
+blue = "#0451a5"
+magenta = "#bc05bc"
+cyan = "#0598bc"
+white = "#a5a5a5"
