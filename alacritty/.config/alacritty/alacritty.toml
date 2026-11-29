@@ -1,4 +1,5 @@
 # Theme follows the system light/dark setting (see ~/.local/bin/theme-sync); current.toml is generated.
+[general]
 import = ["~/.config/alacritty/themes/current.toml"]
 
 [font]
