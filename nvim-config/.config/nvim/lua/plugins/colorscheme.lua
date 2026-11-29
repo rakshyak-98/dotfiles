@@ -1,5 +1,4 @@
--- Theme: dark habamax. Switch by requiring another module in lua/themes
--- (e.g. themes.light for VS Code Light Modern).
+-- Theme: follows the system light/dark setting (lua/themes/auto.lua).
 return {
   {
     -- Built-in colorscheme loader (no external plugin)
@@ -8,7 +7,7 @@ return {
     lazy = false,
     priority = 1000,
     config = function()
-      require("themes.habamax")
+      require("themes.auto")
     end,
   },
 }

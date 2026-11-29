@@ -1,5 +1,5 @@
-# Switch theme: change the import below to themes/habamax.toml, themes/light.toml, or themes/dark.toml
-import = ["~/.config/alacritty/themes/dark.toml"]
+# Theme follows the system light/dark setting (see ~/.local/bin/theme-sync); current.toml is generated.
+import = ["~/.config/alacritty/themes/current.toml"]
 
 [font]
 size = 10

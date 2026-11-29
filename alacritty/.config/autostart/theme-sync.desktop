@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Theme Sync
+Comment=Switch Alacritty, tmux, Vim and Neovim with the system light/dark theme
+Exec=%h/.local/bin/theme-sync watch
+NoDisplay=true
+X-GNOME-Autostart-enabled=true

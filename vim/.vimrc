@@ -47,9 +47,9 @@ nnoremap <leader>w :w<CR>
 nnoremap <leader>q :q<CR>
 nnoremap <esc> :noh<return><esc>
 
-" Theme: VS Code Light Modern. Switch by sourcing another file in ~/.vim/themes
-" (e.g. themes/habamax.vim for the dark built-in).
-source ~/.vim/themes/light.vim
+" Theme: follows the system light/dark setting (themes/auto.vim reads ~/.config/theme-mode).
+" Pin one instead by sourcing themes/light.vim or themes/habamax.vim.
+source ~/.vim/themes/auto.vim
 
 augroup vimrc_basics
   autocmd!

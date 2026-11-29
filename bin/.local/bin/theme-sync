@@ -1,0 +1,50 @@
+#!/usr/bin/env bash
+# theme-sync [apply|watch|mode]
+#   apply  sync alacritty, tmux, vim and nvim to the GNOME light/dark setting (default)
+#   watch  apply now, then re-apply whenever the system theme changes
+#   mode   print "light" or "dark"
+set -u
+
+CONF="${XDG_CONFIG_HOME:-$HOME/.config}"
+STATE="$CONF/theme-mode"          # read by vim/nvim (themes/auto.*)
+SCHEMA=org.gnome.desktop.interface
+
+mode() {
+  case "$(gsettings get $SCHEMA color-scheme 2>/dev/null)" in
+    *prefer-dark*) echo dark ;;
+    *) echo light ;;              # 'default' and 'prefer-light' are light on GNOME
+  esac
+}
+
+# copy_if_changed SRC DEST -> true when DEST was updated
+copy_if_changed() {
+  [[ -f "$1" ]] || return 1
+  cmp -s "$1" "$2" 2>/dev/null && return 1
+  cp "$1" "$2.tmp" && mv "$2.tmp" "$2"
+}
+
+apply() {
+  local m; m="$(mode)"
+  mkdir -p "$CONF"
+  [[ "$(cat "$STATE" 2>/dev/null)" == "$m" ]] || { echo "$m" > "$STATE.tmp" && mv "$STATE.tmp" "$STATE"; }
+
+  # Alacritty watches its imports, so replacing current.toml live-reloads every window.
+  copy_if_changed "$CONF/alacritty/themes/$m.toml" "$CONF/alacritty/themes/current.toml"
+
+  # tmux: refresh the file for future sessions and re-source it in a running server.
+  copy_if_changed "$CONF/tmux/themes/$m.conf" "$CONF/tmux/themes/current.conf"
+  if command -v tmux >/dev/null && tmux has-session 2>/dev/null && [[ -f "$CONF/tmux/themes/current.conf" ]]; then
+    tmux source-file "$CONF/tmux/themes/current.conf" 2>/dev/null
+  fi
+  # vim/nvim poll $STATE (and re-check on FocusGained) — nothing to push.
+}
+
+case "${1:-apply}" in
+  apply) apply ;;
+  mode)  mode ;;
+  watch)
+    apply
+    gsettings monitor $SCHEMA color-scheme | while read -r _; do apply; done
+    ;;
+  *) echo "usage: theme-sync [apply|watch|mode]" >&2; exit 2 ;;
+esac
