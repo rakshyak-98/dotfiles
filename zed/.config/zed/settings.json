@@ -126,6 +126,16 @@
 			"hard_tabs": true,
 			"tab_size": 4,
 		},
+		"Java": {
+			"language_servers": ["jdtls", "!java", "..."],
+		},
+	},
+	"lsp": {
+		"jdtls": {
+			"settings": {
+				"java_home": "/usr/lib/jvm/java-21-openjdk-amd64",
+			},
+		},
 	},
 	"ensure_final_newline_on_save": true,
 	"base_keymap": "VSCode",
