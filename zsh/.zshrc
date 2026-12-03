@@ -109,6 +109,7 @@ fi
 (( $+commands[direnv] )) && eval "$(direnv hook zsh)"
 
 # bat as man pager (colored man pages)
+export BAT_THEME="OneHalfLight"  # light theme for white terminal. Alternatives: ansi, GitHub, "Solarized (light)", gruvbox-light
 (( $+commands[bat] )) && export MANPAGER="sh -c 'col -bx | bat -l man -p'" MANROFFOPT='-c'
 
 # -----------------------------------------------------------------------------
@@ -164,7 +165,7 @@ ZSH_AUTOSUGGEST_STRATEGY=(history completion)
 export EDITOR='nvim'
 export VISUAL="$EDITOR"
 export PAGER='less'
-export LESS='-R'
+export LESS='-FRX'
 export LANG="${LANG:-en_US.UTF-8}"
 export LC_ALL="${LC_ALL:-en_US.UTF-8}"
 
